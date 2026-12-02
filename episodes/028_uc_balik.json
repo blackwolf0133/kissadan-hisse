@@ -1,0 +1,53 @@
+{
+ "id": "028",
+ "slug": "uc_balik",
+ "title": "Üç Balık",
+ "seed": 28531,
+ "kanca_yazi": "Ağ yarın geliyor. Üç balık, üç karar",
+ "characters": {
+  "AKILLI": "a slim silver fish with a long flowing blue tail fin and bright alert eyes, plain natural fish",
+  "KURNAZ": "an orange fish with white stripes and a sly half-closed eye, plain natural fish",
+  "TEMBEL": "a fat round yellow fish with droopy sleepy eyes, plain natural fish"
+ },
+ "scenes": [
+  {
+   "text": "Üç balık aynı haberi duydu. Biri hemen kaçtı, biri numara yaptı, biri sadece bekledi.",
+   "prompt": "underwater view of a clear reedy pond, {AKILLI}, {KURNAZ} and {TEMBEL} side by side looking up in alarm at the shadow of a net on the water surface, no people",
+   "yer": "Kelile ve Dimne"
+  },
+  {
+   "text": "Sazlık bir gölde üç balık yaşarmış. Bir akşam kıyıdan iki balıkçının sesi gelmiş: Yarın ağı buraya atacağız.",
+   "prompt": "two fishermen in simple Anatolian clothes standing on the reedy shore of a pond at dusk looking at the water, a folded brown net on the ground, wide shot"
+  },
+  {
+   "text": "Akıllı balık hiç beklememiş. O gece küçük dereden süzülüp nehre kaçmış.",
+   "prompt": "{AKILLI} swimming away fast through a narrow moonlit stream toward a wide river, no people"
+  },
+  {
+   "text": "Sabah ağ atılmış. Kurnaz balık suyun yüzüne çıkıp ölü taklidi yapmış.",
+   "prompt": "{KURNAZ} floating belly-up on the water surface inside a brown rope net, one eye secretly open, morning light, no people"
+  },
+  {
+   "text": "Balıkçılar onu işe yaramaz sanıp kıyıya bırakmış. O da kayıp suya geri dönmüş.",
+   "prompt": "{KURNAZ} sliding from the muddy bank back into the pond with a splash, two fishermen far away walking off with their net, wide shot"
+  },
+  {
+   "text": "Tembel balık ise ne yapacağını düşünürken ağın içinde kalmış.",
+   "prompt": "{TEMBEL} looking surprised inside a brown rope net being lifted out of the water, drops falling, no people"
+  },
+  {
+   "text": "Tehlike haber verdiyse, beklemek en büyük hatadır.",
+   "prompt": "{AKILLI} swimming happily in a wide sunlit river with green water plants, calm and free, no people"
+  }
+ ],
+ "hisse": "Tehlike haber verdiyse, beklemek en büyük hatadır.",
+ "son_alt": "Bunu her işi son güne bırakan arkadaşına gönder",
+ "caption": "Hangisi kurtuldu? 🐟\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#keliledimne",
+  "#masal",
+  "#kıssadanhisse",
+  "#balık",
+  "#kıssadanhissetr"
+ ]
+}

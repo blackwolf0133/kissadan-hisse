@@ -1,0 +1,52 @@
+{
+ "id": "027",
+ "slug": "bir_bardak_su",
+ "title": "Bir Bardak Su",
+ "seed": 27419,
+ "kanca_yazi": "Bütün ülkesini bir bardak suya verdi",
+ "characters": {
+  "PADISAH": "a proud middle-aged sultan with a black curled beard, a huge white turban with a red jewel and a golden kaftan",
+  "DERVIS": "a calm old dervish with a long grey beard, a tall camel-colored felt hat and a patched brown cloak"
+ },
+ "scenes": [
+  {
+   "text": "Bütün mülkünü bir bardak suya verdi. Hem de iki kere.",
+   "prompt": "{PADISAH} on a golden throne staring with wide eyes at a single small clay cup of water on a low table, {DERVIS} standing calmly before him, grand palace hall",
+   "yer": "Padişah ile Derviş"
+  },
+  {
+   "text": "Padişah, sarayına konuk olan bir dervişe hazinelerini, ordularını, şehirlerini anlata anlata bitirememiş.",
+   "prompt": "{PADISAH} standing proudly on a palace balcony overlooking a vast domed city, {DERVIS} beside him listening quietly, golden afternoon, wide shot"
+  },
+  {
+   "text": "Derviş sormuş: Çölde susuz kalsan, bir bardak suya ne verirdin?",
+   "prompt": "{DERVIS} speaking gently, {PADISAH} listening with a raised eyebrow, a small clay cup of water on a table between them"
+  },
+  {
+   "text": "Padişah hiç düşünmeden cevap vermiş: Mülkümün yarısını.",
+   "prompt": "{PADISAH} alone in an endless sand desert under a blazing sun, thirsty and tired, a small clay cup of water shining far ahead on the sand, wide shot"
+  },
+  {
+   "text": "Peki o su içinde kalıp seni hasta etse, şifası için ne verirdin?",
+   "prompt": "{DERVIS} asking calmly, {PADISAH} sitting on cushions looking worried, palace room with tall arched windows"
+  },
+  {
+   "text": "Padişah yutkunmuş, sesi kısılmış: Kalan yarısını.",
+   "prompt": "close-up of {PADISAH} swallowing hard with a thoughtful humbled face, the jewel on his turban glinting"
+  },
+  {
+   "text": "Derviş gülümsemiş: Demek bütün mülkün iki bardak su etmiyor; bir bardak suya muhtaç olan, malıyla övünmez.",
+   "prompt": "{DERVIS} walking away through the palace gate at sunset, {PADISAH} watching him from the steps holding nothing, humble expression, wide shot"
+  }
+ ],
+ "hisse": "Bir bardak suya muhtaç olan, malıyla övünmez.",
+ "son_alt": "Bunu her şeyi parayla ölçen arkadaşına gönder",
+ "caption": "Bir bardak su kaç para? 💧\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#padişahvederviş",
+  "#hikaye",
+  "#kıssadanhisse",
+  "#tevazu",
+  "#kıssadanhissetr"
+ ]
+}

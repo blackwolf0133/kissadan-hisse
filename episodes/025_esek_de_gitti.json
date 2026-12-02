@@ -1,0 +1,52 @@
+{
+ "id": "025",
+ "slug": "esek_de_gitti",
+ "title": "Eşek de Gitti",
+ "seed": 25183,
+ "kanca_yazi": "Bütün gece söyledi, sabah anlamını öğrendi",
+ "characters": {
+  "SOFU": "a thin middle-aged travelling dervish with a short black beard, a tall brown felt hat and a long grey cloak",
+  "ESEK": "a small grey donkey with long ears, a white muzzle and a dark stripe on its back, plain natural animal, no saddle"
+ },
+ "scenes": [
+  {
+   "text": "Bütün gece en yüksek sesle o şarkıyı söyledi. Sabah, şarkının kendi eşeği hakkında olduğunu anladı.",
+   "prompt": "{SOFU} singing joyfully with closed eyes in the middle of a circle of clapping dervishes in brown robes, lantern-lit old lodge hall at night",
+   "yer": "Mevlânâ · Mesnevi"
+  },
+  {
+   "text": "Yorgun bir yolcu, eşeğini ahıra bağlayıp bir dergâhta konaklamış.",
+   "prompt": "{SOFU} leading {ESEK} into an old stone stable beside a domed dervish lodge at dusk, wide shot"
+  },
+  {
+   "text": "Dergâhtakilerin karnı açmış. Gizlice eşeği satıp büyük bir sofra kurmuşlar.",
+   "prompt": "a merchant in a striped robe leading {ESEK} away down a moonlit dirt road, two dervishes in brown robes watching from the lodge gate, wide shot"
+  },
+  {
+   "text": "Yemekten sonra bir nakarat başlamış: Eşek gitti, eşek gitti!",
+   "prompt": "dervishes in brown robes sitting around a big round copper tray full of food, laughing and singing, warm lantern light"
+  },
+  {
+   "text": "Yolcu da coşmuş. Herkesten yüksek sesle o da bağırmış: Eşek gitti!",
+   "prompt": "{SOFU} standing up and singing loudly with a huge smile among clapping dervishes in brown robes, lantern-lit hall"
+  },
+  {
+   "text": "Sabah ahıra inmiş, eşek yok. Hizmetçi omuz silkmiş: Söyleyecektim ama en çok sen söylüyordun.",
+   "prompt": "{SOFU} standing shocked in an empty stone stable with a loose rope hanging from a wooden post, a young servant shrugging at the doorway, morning light"
+  },
+  {
+   "text": "Anlamadan tekrarladığın söz, bir gün senin eşeğini götürür.",
+   "prompt": "{SOFU} walking alone on a dusty road at sunrise carrying his own heavy saddlebag on his shoulder, long empty road ahead, wide shot"
+  }
+ ],
+ "hisse": "Anlamadan tekrarladığın söz, bir gün senin eşeğini götürür.",
+ "son_alt": "Bunu herkese uyan arkadaşına gönder",
+ "caption": "Eşek kimin eşeğiymiş? 🫏\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#mesnevi",
+  "#mevlana",
+  "#kıssadanhisse",
+  "#hikaye",
+  "#kıssadanhissetr"
+ ]
+}

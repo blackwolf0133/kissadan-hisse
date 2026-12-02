@@ -1,0 +1,52 @@
+{
+ "id": "030",
+ "slug": "tuzlu_esek",
+ "title": "Tuzlu Eşek",
+ "seed": 30757,
+ "kanca_yazi": "Aynı numarayı iki kez denedi, yandı",
+ "characters": {
+  "ESEK": "a grey donkey with long ears, a fluffy dark mane and a white muzzle, plain natural animal, no clothes",
+  "TACIR": "a stout merchant with a bushy brown moustache, a red fez and a green vest"
+ },
+ "scenes": [
+  {
+   "text": "Dereye düşünce yükü hafifledi. Aynı numarayı ikinci kez denediğinde yükü iki katına çıktı.",
+   "prompt": "{ESEK} sitting in a shallow stream with heavy dripping sacks on its back, looking surprised, {TACIR} on the bank with wide eyes, wide shot",
+   "yer": "Ezop Masalları"
+  },
+  {
+   "text": "Bir tüccar, eşeğine çuval çuval tuz yükleyip yola çıkmış.",
+   "prompt": "{TACIR} walking beside {ESEK} loaded with white cloth sacks on a dusty country road, morning, wide shot"
+  },
+  {
+   "text": "Dereden geçerken eşeğin ayağı kaymış, suya oturmuş. Tuz erimiş, yük hafiflemiş.",
+   "prompt": "{ESEK} sitting in a shallow clear stream with lighter flat sacks on its back, a happy surprised face, small bubbles in the water, no people"
+  },
+  {
+   "text": "Ertesi gün aynı dereye gelince, eşek bu kez bile bile suya oturmuş.",
+   "prompt": "{ESEK} sitting down on purpose in the shallow stream with a sly grin, {TACIR} on the bank frowning, wide shot"
+  },
+  {
+   "text": "Ama o gün sırtındaki çuvallarda tuz değil, sünger varmış.",
+   "prompt": "close-up of round bulky brown sacks with sea sponges peeking out of the top, soaking up water in the stream"
+  },
+  {
+   "text": "Süngerler suyu emdikçe yük ağırlaşmış. Eşek ancak güç bela kıyıya çıkabilmiş.",
+   "prompt": "{ESEK} climbing slowly out of the stream with huge swollen dripping sacks, very tired, {TACIR} waiting on the bank, wide shot"
+  },
+  {
+   "text": "Her derede aynı kurnazlığa güvenen, bir gün kendi yükünün altında kalır.",
+   "prompt": "{ESEK} walking slowly and humbly beside {TACIR} on a country road at sunset, both seen from behind, wide shot"
+  }
+ ],
+ "hisse": "Aynı kurnazlık her derede işe yaramaz.",
+ "son_alt": "Bunu hep aynı bahaneyi kullanan arkadaşına gönder",
+ "caption": "Eşek neden bile bile oturdu? 🫏\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#ezop",
+  "#masal",
+  "#kıssadanhisse",
+  "#eşek",
+  "#kıssadanhissetr"
+ ]
+}

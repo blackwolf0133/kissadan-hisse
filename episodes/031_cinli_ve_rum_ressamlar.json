@@ -1,0 +1,53 @@
+{
+ "id": "031",
+ "slug": "cinli_ve_rum_ressamlar",
+ "title": "Çinli ve Rum Ressamlar",
+ "seed": 31861,
+ "kanca_yazi": "Tek fırça sürmediler, yarışmayı kazandılar",
+ "characters": {
+  "PADISAH": "an elderly sultan with a short white beard, a tall white turban and a purple kaftan",
+  "CINLI": "a master painter with a long thin black moustache, a round black cap and a red silk robe",
+  "RUMLU": "a young craftsman with curly brown hair, a blue tunic and a white apron"
+ },
+ "scenes": [
+  {
+   "text": "Bir ay boyunca duvara tek fırça sürmediler. Yine de yarışmayı onlar kazandı.",
+   "prompt": "{RUMLU} standing proudly beside a plain wall polished to a brilliant mirror shine, {PADISAH} looking at it in amazement, palace hall",
+   "yer": "Mevlânâ · Mesnevi"
+  },
+  {
+   "text": "Padişah, Çinli ve Rum ustalara karşılıklı iki duvar vermiş: Kim daha güzelini yaparsa ödül onun.",
+   "prompt": "{PADISAH} on a throne between two long empty facing walls of a grand hall, {CINLI} on the left and {RUMLU} on the right, wide shot"
+  },
+  {
+   "text": "Araya bir perde çekilmiş. Çinliler yüzlerce renk boya istemiş, gece gündüz çalışmışlar.",
+   "prompt": "{CINLI} and his painters in red robes painting a huge colorful garden mural with birds and flowers, buckets of bright paint, a heavy curtain on one side, wide shot"
+  },
+  {
+   "text": "Rumlar ise hiç boya istememiş. Sadece kendi duvarlarını cilalamış da cilalamışlar.",
+   "prompt": "{RUMLU} and craftsmen in blue tunics polishing a plain grey wall with soft cloths, the wall starting to shine, a heavy curtain on one side, wide shot"
+  },
+  {
+   "text": "Gün gelmiş, perde kaldırılmış. Çinlilerin resmi göz kamaştırıyormuş.",
+   "prompt": "a heavy curtain being drawn open in a palace hall revealing a dazzling colorful garden mural, {PADISAH} smiling"
+  },
+  {
+   "text": "Ama Rumların duvarı ayna gibi parlamış; o resmi ışıkla birlikte daha da canlı yansıtmış.",
+   "prompt": "a mirror-smooth polished wall reflecting a colorful garden mural with sparkling light, the reflection glowing even brighter than the original, {PADISAH} staring amazed"
+  },
+  {
+   "text": "Gönlünü parlatan, her güzelliği kendinde taşır.",
+   "prompt": "{RUMLU} and {CINLI} standing side by side smiling in front of the shining mirror wall at sunset, warm golden light"
+  }
+ ],
+ "hisse": "Gönlünü parlatan, her güzelliği kendinde taşır.",
+ "son_alt": "Bunu gönlü ayna gibi bir dostuna gönder",
+ "caption": "Boyasız resim olur mu? 🎨\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#mesnevi",
+  "#mevlana",
+  "#kıssadanhisse",
+  "#sanat",
+  "#kıssadanhissetr"
+ ]
+}

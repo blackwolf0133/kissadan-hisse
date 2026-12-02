@@ -1,0 +1,52 @@
+{
+ "id": "029",
+ "slug": "edebi_kimden",
+ "title": "Edebi Kimden Öğrendi",
+ "seed": 29643,
+ "kanca_yazi": "En edepli adamın hocası kimdi?",
+ "characters": {
+  "LOKMAN": "a wise humble man with kind eyes, a short grey beard, a simple cream-colored robe and a plain brown head wrap",
+  "BAGIRAN": "a loud red-faced man with a big black moustache, a crooked orange turban and a yellow vest"
+ },
+ "scenes": [
+  {
+   "text": "Herkes onu edebiyle tanırdı. Ama bunu kimden öğrendiğini söyleyince herkes donup kaldı.",
+   "prompt": "{LOKMAN} sitting calmly under a big plane tree, a circle of young students in simple robes staring at him with open mouths, village square",
+   "yer": "Lokman Hekim"
+  },
+  {
+   "text": "Bir gün çevresindeki gençler, Lokman Hekim'e merakla sormuş: Bu edebi, bu inceliği kimden öğrendin?",
+   "prompt": "young students in simple robes leaning forward curiously toward {LOKMAN} who sits on a stone bench, shady courtyard"
+  },
+  {
+   "text": "Lokman hiç düşünmeden gülümsemiş: Edepsizlerden.",
+   "prompt": "close-up of {LOKMAN} smiling gently with a twinkle in his eyes"
+  },
+  {
+   "text": "Çarşıda bağıran adamı görünce, herkesin ondan nasıl kaçtığını izledim. Sesimi alçalttım.",
+   "prompt": "{BAGIRAN} shouting with a wide-open mouth in a busy old bazaar, shoppers turning away from him, {LOKMAN} watching quietly from a distance, wide shot"
+  },
+  {
+   "text": "Sözü kesilen birinin yüzünün nasıl düştüğünü gördüm. Ben de dinlemeyi öğrendim.",
+   "prompt": "{BAGIRAN} talking loudly over a quiet young man who looks down sadly at a teahouse table, {LOKMAN} sitting nearby watching"
+  },
+  {
+   "text": "Kimin neyi beni rahatsız ettiyse, o şeyi kendimden söküp attım.",
+   "prompt": "{LOKMAN} sitting alone on a hill at sunset, thoughtful, looking at the town below, wide shot"
+  },
+  {
+   "text": "Başkasında sevmediğin şey, sana en iyi dersi verir.",
+   "prompt": "{LOKMAN} and young students sitting in a circle on the grass under a tree, everyone smiling and listening, golden light"
+  }
+ ],
+ "hisse": "Başkasında sevmediğin şey, sana en iyi dersi verir.",
+ "son_alt": "Bunu herkesten bir şey öğrenen arkadaşına gönder",
+ "caption": "Edep kimden öğrenilir? 🌿\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#lokmanhekim",
+  "#edep",
+  "#kıssadanhisse",
+  "#hikaye",
+  "#kıssadanhissetr"
+ ]
+}

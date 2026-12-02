@@ -1,0 +1,52 @@
+{
+ "id": "026",
+ "slug": "kurbaga_ve_okuz",
+ "title": "Kurbağa ve Öküz",
+ "seed": 26297,
+ "kanca_yazi": "Öküz kadar olmak istedi, nefesiyle ödedi",
+ "characters": {
+  "KURBAGA": "a small round green frog with big golden eyes and a pale yellow belly, plain natural animal, no clothes",
+  "OKUZ": "a huge calm brown ox with long curved horns and a cream-colored face, plain natural animal, no clothes"
+ },
+ "scenes": [
+  {
+   "text": "Öküz kadar büyük olmak istedi. Bedelini kendi nefesiyle ödedi.",
+   "prompt": "{KURBAGA} puffed up into an enormous round green ball on a lily pad, cheeks bulging, {OKUZ} grazing calmly by the pond in the background, no people",
+   "yer": "Ezop Masalları"
+  },
+  {
+   "text": "Küçük bir kurbağa, göl kıyısında otlayan kocaman bir öküz görmüş ve gözlerini ondan alamamış.",
+   "prompt": "{KURBAGA} sitting on a small rock looking up in awe at {OKUZ} drinking at the edge of a reedy pond, low angle, no people"
+  },
+  {
+   "text": "Yavrularına dönmüş: Ben de o kadar büyük olabilirim, demiş.",
+   "prompt": "{KURBAGA} standing proudly on a lily pad with its chest out, three tiny green froglets watching from nearby lily pads, no people"
+  },
+  {
+   "text": "Derin bir nefes almış, şişmiş. Yavrular kıkırdamış: Daha çok uzaksın.",
+   "prompt": "{KURBAGA} slightly puffed up and round on a lily pad, three tiny green froglets giggling, {OKUZ} far behind, no people"
+  },
+  {
+   "text": "Bir nefes daha, bir nefes daha. Nefesi daraldıkça inadı büyümüş.",
+   "prompt": "{KURBAGA} puffed up very big and round, straining with closed eyes, reflection in the pond water, {OKUZ} looking over curiously, no people"
+  },
+  {
+   "text": "Sonunda nefesi tükenmiş; sönüp suya yuvarlanmış, bir daha da öküze bakmamış.",
+   "prompt": "close-up of the still pond surface with ripples spreading around an empty lily pad, tiny bubbles, a small green frog head peeking shyly from under the water, no people"
+  },
+  {
+   "text": "Başkasının boyuyla kendini ölçen, kendi nefesini tüketir.",
+   "prompt": "{KURBAGA} at normal small size sitting calmly on a lily pad at sunset beside its three froglets, {OKUZ} walking away in the distance, no people"
+  }
+ ],
+ "hisse": "Başkasının boyuyla kendini ölçen, kendi nefesini tüketir.",
+ "son_alt": "Bunu herkesle yarışan arkadaşına gönder",
+ "caption": "Neden bu kadar şişti? 🐸\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#ezop",
+  "#masal",
+  "#kıssadanhisse",
+  "#kurbağa",
+  "#kıssadanhissetr"
+ ]
+}
