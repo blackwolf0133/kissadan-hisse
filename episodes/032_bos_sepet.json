@@ -1,0 +1,53 @@
+{
+ "id": "032",
+ "slug": "bos_sepet",
+ "title": "Boş Sepet",
+ "seed": 32971,
+ "kanca_yazi": "Boş sepeti neden geri taşıdı?",
+ "characters": {
+  "OGUL": "a strong middle-aged village man with a thick brown moustache, a brown felt cap and a dark red vest",
+  "DEDE": "a very old frail man with a long thin white beard, a white skullcap and a faded grey robe",
+  "TORUN": "a small boy about seven years old with messy black hair, big curious eyes and a bright yellow shirt"
+ },
+ "scenes": [
+  {
+   "text": "Babasını sepete koyup dağa çıkardı. Ama asıl dersi küçük oğlundan aldı.",
+   "prompt": "{OGUL} climbing a rocky mountain path carrying {DEDE} in a large woven basket on his back, {TORUN} walking behind them, wide shot, misty morning",
+   "yer": "Anadolu Masalı"
+  },
+  {
+   "text": "Eskiden bir köyde yaşlananlar dağa bırakılırmış. Bir adam da ihtiyar babasını sırtındaki sepete oturtmuş.",
+   "prompt": "{OGUL} lifting a large woven basket onto his back in front of a small stone village house, {DEDE} sitting inside the basket looking down sadly, wide shot"
+  },
+  {
+   "text": "Küçük oğlu da peşlerinden yürümüş, hiç sesini çıkarmadan.",
+   "prompt": "{TORUN} walking quietly on a mountain path, looking up thoughtfully at his father far ahead, pine trees, wide shot"
+  },
+  {
+   "text": "Dağın başında adam sepeti indirmiş, babasını yaşlı bir ağacın dibine oturtmuş.",
+   "prompt": "{DEDE} sitting alone under a big old oak tree on a windy mountaintop, {OGUL} turning away, an empty woven basket on the ground, wide shot"
+  },
+  {
+   "text": "Dönerken çocuk boş sepeti sırtlamış. Babası şaşırmış: Onu neden alıyorsun?",
+   "prompt": "{TORUN} carrying a large empty woven basket on his back, {OGUL} looking back at him surprised, mountain path, wide shot"
+  },
+  {
+   "text": "Çocuk saf saf cevap vermiş: Sen yaşlanınca seni de bununla getireceğim. Adam donup kalmış, babasını geri almış.",
+   "prompt": "{OGUL} hugging {DEDE} under the old oak tree with tears in his eyes, {TORUN} standing nearby with the empty basket, golden light"
+  },
+  {
+   "text": "Büyüğüne ne yaparsan, küçüğün seyreder ve öğrenir.",
+   "prompt": "{OGUL}, {DEDE} and {TORUN} sitting together at a low wooden table in front of a warm village house at sunset, smiling, wide shot"
+  }
+ ],
+ "hisse": "Büyüğüne ne yaparsan, küçüğün de onu öğrenir.",
+ "son_alt": "Bunu anne babasına düşkün birine gönder",
+ "caption": "Sepet neden geri geldi? 🧺\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#anadolumasalları",
+  "#aile",
+  "#kıssadanhisse",
+  "#hikaye",
+  "#kıssadanhissetr"
+ ]
+}

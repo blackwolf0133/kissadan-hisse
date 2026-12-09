@@ -1,0 +1,52 @@
+{
+ "id": "034",
+ "slug": "dunya_bir_han",
+ "title": "Dünya Bir Han",
+ "seed": 34197,
+ "kanca_yazi": "Saraya girip sordu: Bu han kimin?",
+ "characters": {
+  "SULTAN": "a young sultan with a thin black moustache and no beard, a tall green turban with a white feather and a blue kaftan with gold trim",
+  "DERVIS": "a cheerful barefoot wandering dervish with a short white beard, a round white felt cap and a faded green patched cloak, a small cloth bundle beside him"
+ },
+ "scenes": [
+  {
+   "text": "Sarayın ortasına oturdu, bohçasını açtı ve sordu: Bu han kimin?",
+   "prompt": "{DERVIS} sitting cross-legged in the middle of a grand marble palace hall next to his small open cloth bundle, guards staring at him in shock, wide shot",
+   "yer": "Padişah ile Derviş"
+  },
+  {
+   "text": "Bir gün yorgun bir derviş, kimseye aldırmadan sarayın kapısından girmiş, taht salonunda kendine yer yapmış.",
+   "prompt": "{DERVIS} walking calmly through huge open palace gates past surprised guards in red uniforms, wide shot"
+  },
+  {
+   "text": "Padişah öfkeyle ayağa kalkmış: Burası han değil, benim sarayım! Çık git!",
+   "prompt": "{SULTAN} standing up angrily from a golden throne, frowning at {DERVIS} who sits calmly on the carpet, grand hall"
+  },
+  {
+   "text": "Derviş sakin sakin sormuş: Senden önce burada kim vardı? Babam. Ondan önce? Dedem.",
+   "prompt": "{DERVIS} talking calmly to {SULTAN}, behind them a long gallery wall with large painted portraits of old sultans, wide shot"
+  },
+  {
+   "text": "Peki senden sonra kim kalacak? Padişah bir an durmuş: Oğlum.",
+   "prompt": "close-up of {SULTAN} pausing thoughtfully, his anger fading, soft light from a tall palace window"
+  },
+  {
+   "text": "Derviş gülümsemiş: Herkesin birkaç gece kalıp gittiği yere han denir, sultanım.",
+   "prompt": "{DERVIS} smiling gently at {SULTAN}, through the palace window a caravan of camels passing by an old roadside inn in the distance"
+  },
+  {
+   "text": "Dünya bir handır; misafir olduğunu unutma.",
+   "prompt": "{SULTAN} and {DERVIS} standing together on a palace balcony at sunset looking at the city and the road beyond, wide shot"
+  }
+ ],
+ "hisse": "Dünya bir handır; misafir olduğunu unutma.",
+ "son_alt": "Bunu malına mülküne takılan birine gönder",
+ "caption": "Saray mı, han mı? 🏰\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#padişah",
+  "#derviş",
+  "#kıssadanhisse",
+  "#hikaye",
+  "#kıssadanhissetr"
+ ]
+}

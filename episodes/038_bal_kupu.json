@@ -1,0 +1,51 @@
+{
+ "id": "038",
+ "slug": "bal_kupu",
+ "title": "Bal Küpü",
+ "seed": 38647,
+ "kanca_yazi": "Bir küp balla zengin oldu, sonra…",
+ "characters": {
+  "ZAHIT": "a thin young hermit with a short black beard, a simple white robe, a white skullcap and a long wooden staff"
+ },
+ "scenes": [
+  {
+   "text": "Daha bir damla bal satmadan, hayalinde konak sahibi olmuştu. Sonra tek bir hareket…",
+   "prompt": "{ZAHIT} lying on a straw mat in a small stone room at night, smiling dreamily, a clay honey pot hanging from a rope on the ceiling above him",
+   "yer": "Kelile ve Dimne"
+  },
+  {
+   "text": "Bir zâhide her gün bal getirirlermiş. O da artanını bir küpe doldurup tavana asmış.",
+   "prompt": "close-up of a round clay pot full of golden honey hanging from a rope under the wooden ceiling beams, warm candle light"
+  },
+  {
+   "text": "Bir gece küpe bakıp hayale dalmış: Bunu satar, birkaç keçi alırım.",
+   "prompt": "{ZAHIT} lying on his back looking up at the hanging honey pot, a dreamy cloud above his head showing a few goats on a green hill"
+  },
+  {
+   "text": "Keçiler çoğalır, sürü olur. Sonra bir bahçe, bir ev, belki de bir konak…",
+   "prompt": "a dreamy golden vision of a big white mansion with a lush garden and a large herd of goats, soft glowing clouds around it, no people"
+  },
+  {
+   "text": "Hayal o kadar tatlıymış ki, sevinçle asasını havaya kaldırıp savurmuş.",
+   "prompt": "{ZAHIT} jumping up joyfully and swinging his long wooden staff high in the air, the hanging honey pot right above, small room, wide shot"
+  },
+  {
+   "text": "Asa küpe çarpmış. Küp kırılmış, bütün bal başından aşağı akmış.",
+   "prompt": "{ZAHIT} standing still with sticky golden honey dripping down his skullcap and robe, broken clay pieces on the floor, shocked face"
+  },
+  {
+   "text": "Eldekini unutup hayale dalan, ikisini de kaybeder.",
+   "prompt": "{ZAHIT} sitting on the floor among clay shards, laughing softly at himself, morning light through a small window"
+  }
+ ],
+ "hisse": "Eldekini unutup hayale dalan, ikisini de kaybeder.",
+ "son_alt": "Bunu kafasında servet kuran arkadaşına gönder",
+ "caption": "Bal küpüne ne oldu? 🍯\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#keliledimne",
+  "#masal",
+  "#kıssadanhisse",
+  "#hayal",
+  "#kıssadanhissetr"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": "033",
+ "slug": "ordek_ve_yildiz",
+ "title": "Ördek ve Yıldız",
+ "seed": 33083,
+ "kanca_yazi": "Balık önündeydi, yine de aç kaldı",
+ "characters": {
+  "ORDEK": "a white duck with a bright orange beak, orange feet and a small grey spot on top of its head, plain natural animal, no clothes"
+ },
+ "scenes": [
+  {
+   "text": "Bir kez yanıldı diye, önünden geçen gerçek balığa bile dokunmadı.",
+   "prompt": "{ORDEK} floating still on a calm pond, a shiny silver fish swimming right in front of it, the duck looking away stubbornly, no people",
+   "yer": "Kelile ve Dimne"
+  },
+  {
+   "text": "Bir gece bir ördek, gölün ortasında parlayan bir ışık görmüş. Balık sanıp dalmış.",
+   "prompt": "{ORDEK} diving head first toward a sparkling bright star reflection on a dark night pond, splashes, no people"
+  },
+  {
+   "text": "Ama yakalamaya çalıştığı şey, suya düşen bir yıldızın yansımasıymış.",
+   "prompt": "{ORDEK} popping up from the water with an empty beak looking confused, bright stars in the night sky reflected all around it, no people"
+  },
+  {
+   "text": "Bütün gece denemiş, gagası hep boş çıkmış. Utanmış, kırılmış.",
+   "prompt": "{ORDEK} sitting sadly on the reedy shore of the pond at night with drooping head, star reflections on the water, no people"
+  },
+  {
+   "text": "Ertesi sabah tam önünden pırıl pırıl, kocaman, gerçek bir balık geçmiş.",
+   "prompt": "close-up of a shiny silver fish swimming just below the clear sunny water surface near orange duck feet, no people"
+  },
+  {
+   "text": "Ördek kıpırdamamış bile: O da yıldızdır, beni bir daha kandıramaz.",
+   "prompt": "{ORDEK} turning its head away proudly while the silver fish swims past, bright morning pond, no people"
+  },
+  {
+   "text": "O gün de aç kalmış. Bir hayal kırıklığı, bütün kapıları kapatmasın.",
+   "prompt": "{ORDEK} alone on the pond at sunset looking thoughtful, a few fish swimming happily nearby, wide shot, no people"
+  }
+ ],
+ "hisse": "Bir hayal kırıklığı yüzünden bütün fırsatlara kapanma.",
+ "son_alt": "Bunu çabuk pes eden arkadaşına gönder",
+ "caption": "Ördek neden aç kaldı? 🦆\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#keliledimne",
+  "#masal",
+  "#kıssadanhisse",
+  "#ördek",
+  "#kıssadanhissetr"
+ ]
+}

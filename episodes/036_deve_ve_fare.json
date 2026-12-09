@@ -1,0 +1,52 @@
+{
+ "id": "036",
+ "slug": "deve_ve_fare",
+ "title": "Deve ve Fare",
+ "seed": 36421,
+ "kanca_yazi": "Deveyi peşine taktı, sonra nehre geldi",
+ "characters": {
+  "DEVE": "a tall tan camel with one hump, long eyelashes and a calm gentle face, a long loose rope hanging from its neck, plain natural animal, no clothes",
+  "FARE": "a tiny brown mouse with big round pink ears and a proud upright pose, plain natural animal, no clothes"
+ },
+ "scenes": [
+  {
+   "text": "Koca deveyi ipinden çekip götürdü. Ta ki önüne bir nehir çıkana kadar.",
+   "prompt": "{FARE} pulling the end of a long rope with its teeth, the rope leading up to {DEVE} walking behind, a wide river ahead in the distance, wide shot, no people",
+   "yer": "Mevlânâ · Mesnevi"
+  },
+  {
+   "text": "Bir fare, yerde sürünen bir deve ipini ağzına almış, çekmeye başlamış.",
+   "prompt": "{FARE} biting the end of a long rope lying on the sandy ground, {DEVE} standing behind looking down at it curiously, no people"
+  },
+  {
+   "text": "Deve de oyuna uymuş, ardından usulca yürümüş. Fare kendini büyük bir kahraman sanmış.",
+   "prompt": "{FARE} marching proudly in front with the rope, {DEVE} following slowly with a gentle smile, desert path, wide shot, no people"
+  },
+  {
+   "text": "Derken önlerine geniş, coşkun bir nehir çıkmış. Fare kıyıda kalakalmış.",
+   "prompt": "{FARE} frozen at the edge of a wide rushing river, {DEVE} standing behind, wide shot, no people"
+  },
+  {
+   "text": "Deve suya girmiş: Bak, su ancak dizime geliyor. Gel haydi.",
+   "prompt": "{DEVE} standing in a river with water only up to its knees, looking back at {FARE} on the shore, no people"
+  },
+  {
+   "text": "Fare titremiş: Senin dizin benim boyumu kat kat aşar. Deve gülümsemiş ve onu sırtına almış.",
+   "prompt": "close-up of {FARE} trembling on a pebble at the riverbank, looking up at the tall legs of {DEVE} in the water, no people"
+  },
+  {
+   "text": "İpi tutmak yetmez; yolu bilmeyen önden yürümesin.",
+   "prompt": "{FARE} riding happily on top of the hump of {DEVE} as they cross the river together at sunset, wide shot, no people"
+  }
+ ],
+ "hisse": "İpi tutmak yetmez; yolu bilmeyen önden yürümesin.",
+ "son_alt": "Bunu her işte öne atılan arkadaşına gönder",
+ "caption": "Fare deveyi nereye götürdü? 🐪\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#mesnevi",
+  "#mevlana",
+  "#kıssadanhisse",
+  "#hikaye",
+  "#kıssadanhissetr"
+ ]
+}

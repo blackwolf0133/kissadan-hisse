@@ -1,0 +1,52 @@
+{
+ "id": "035",
+ "slug": "tilki_ve_kedi",
+ "title": "Tilki ve Kedi",
+ "seed": 35309,
+ "kanca_yazi": "100 hilesi vardı, yine de kaçamadı",
+ "characters": {
+  "TILKI": "a red fox with a bushy white-tipped tail and amber eyes, plain natural animal, no clothes",
+  "KEDI": "a small grey tabby cat with green eyes and a white chest, plain natural animal, no clothes"
+ },
+ "scenes": [
+  {
+   "text": "Yüz hilesi olan tilki kaçamadı. Tek bir yolu bilen kedi kurtuldu.",
+   "prompt": "{KEDI} sitting safely high on a tree branch looking down, {TILKI} running in circles in the meadow below, wide shot, no people",
+   "yer": "Ezop Masalları"
+  },
+  {
+   "text": "Bir gün tilki, kediye böbürlenmiş: Benim yüzlerce hilem var, hiçbir tuzağa düşmem. Ya senin?",
+   "prompt": "{TILKI} standing proudly with chest out and nose up next to {KEDI} at the edge of a forest meadow, no people"
+  },
+  {
+   "text": "Kedi mahcup olmuş: Benim bildiğim tek bir yol var, o kadar.",
+   "prompt": "close-up of {KEDI} looking down shyly with ears slightly lowered, soft forest light, no people"
+  },
+  {
+   "text": "Tam o sırada uzaktan av köpeklerinin havlaması duyulmuş.",
+   "prompt": "{TILKI} and {KEDI} both freezing with ears up, small hunting dogs visible far away on a distant hill, wide shot, no people"
+  },
+  {
+   "text": "Kedi hiç düşünmeden en yakın ağaca tırmanıp dallara saklanmış.",
+   "prompt": "{KEDI} quickly climbing up the trunk of a tall tree, leaves around, no people"
+  },
+  {
+   "text": "Tilki ise hangi hileyi seçeceğine karar veremeden olduğu yerde dönüp durmuş. Köpekler yaklaşmış.",
+   "prompt": "{TILKI} spinning in confusion in the middle of the meadow, hunting dogs running toward it far in the background, {KEDI} watching from a high branch, wide shot, no people"
+  },
+  {
+   "text": "İyi bilinen tek bir yol, akılda karışan yüz plandan iyidir.",
+   "prompt": "{KEDI} resting calmly on a high tree branch at sunset, the empty meadow below, wide shot, no people"
+  }
+ ],
+ "hisse": "İyi bilinen tek yol, yüz yarım plandan iyidir.",
+ "son_alt": "Bunu planlayıp başlamayan arkadaşına gönder",
+ "caption": "Yüz hile mi, tek yol mu? 🦊\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#ezop",
+  "#masal",
+  "#kıssadanhisse",
+  "#tilki",
+  "#kıssadanhissetr"
+ ]
+}

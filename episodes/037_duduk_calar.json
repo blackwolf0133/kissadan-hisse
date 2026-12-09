@@ -1,0 +1,52 @@
+{
+ "id": "037",
+ "slug": "duduk_calar",
+ "title": "Parayı Veren Düdüğü Çalar",
+ "seed": 37533,
+ "kanca_yazi": "On çocuk istedi, düdük birine geldi",
+ "characters": {
+  "HOCA": "an old Turkish man with a round friendly face, a long white beard and a large white turban",
+  "COCUK": "a small boy with rosy cheeks, a red cap and a blue vest"
+ },
+ "scenes": [
+  {
+   "text": "On çocuk ondan düdük istedi. Akşam döndüğünde elinde yalnızca bir tane vardı.",
+   "prompt": "{HOCA} riding a small grey donkey into a village square at dusk, a group of children in colorful old Anatolian clothes running toward him, wide shot",
+   "yer": "Nasreddin Hoca"
+  },
+  {
+   "text": "Nasreddin Hoca eşeğine binmiş, şehir pazarına gidecekmiş. Mahallenin çocukları etrafını sarmış.",
+   "prompt": "{HOCA} on a small grey donkey surrounded by excited village children in colorful clothes, morning, cobblestone street, wide shot"
+  },
+  {
+   "text": "Hoca bana düdük getir! Bana da! Bana da! Herkes istemiş ama kimse para vermemiş.",
+   "prompt": "village children jumping and shouting happily around {HOCA} on his donkey, mouths wide open, wide shot"
+  },
+  {
+   "text": "Sadece bir çocuk birkaç kuruş uzatmış: Hocam, benimkini bununla al.",
+   "prompt": "{COCUK} standing shyly in front of {HOCA} on the donkey, a few old copper coins in a small open cloth pouch on a stone step between them"
+  },
+  {
+   "text": "Akşam Hoca dönmüş. Çocuklar koşmuş ama düdük tek kişiye çıkmış.",
+   "prompt": "{COCUK} happily blowing a small wooden whistle, other children looking at {HOCA} disappointed, village square at sunset"
+  },
+  {
+   "text": "Ötekiler sormuş: Bizimki nerede? Hoca gülümsemiş: Parayı veren düdüğü çalar.",
+   "prompt": "close-up of {HOCA} smiling kindly with a wise twinkle in his eyes, children around him"
+  },
+  {
+   "text": "İstemek kolaydır; bedelini ödeyen sonucu alır.",
+   "prompt": "{COCUK} walking home on a village street at sunset happily blowing his wooden whistle, seen from behind, wide shot"
+  }
+ ],
+ "hisse": "İstemek kolay; bedelini ödeyen sonucu alır.",
+ "son_alt": "Bunu hep bedava isteyen arkadaşına gönder",
+ "caption": "Düdük kimin oldu? 🎶\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#nasreddinhoca",
+  "#fıkra",
+  "#kıssadanhisse",
+  "#hikaye",
+  "#kıssadanhissetr"
+ ]
+}
