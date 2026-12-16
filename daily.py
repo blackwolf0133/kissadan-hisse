@@ -127,8 +127,22 @@ def cmd_pick_publish(_):
     set_output("id", eid)
 
 
+GENEL_ETIKETLER = {"#keşfet", "#kesfet", "#keşfetteyiz", "#keşfetbeniöneçıkar", "#viral", "#fyp", "#foryou", "#foryoupage", "#explore",
+                   "#explorepage", "#reels", "#reel", "#instagood", "#trend"}
+
+
+def konu_etiketleri(etiketler):
+    """Genel (erişime katkısı olmayan) etiketleri at, tekrarları sil, en çok 5 konu etiketi bırak (16 Aralık keşfet kuralları)."""
+    out = []
+    for h in etiketler:
+        if h.lower() in GENEL_ETIKETLER or h.lower() in [x.lower() for x in out]:
+            continue
+        out.append(h)
+    return out[:5]
+
+
 def caption(ep):
-    return f"{ep['caption']}\n\n{AI_NOTE}\n\n{' '.join(ep.get('hashtags', [])[:5])}"
+    return f"{ep['caption']}\n\n{AI_NOTE}\n\n{' '.join(konu_etiketleri(ep.get('hashtags', [])))}"
 
 
 def cmd_caption(a):
