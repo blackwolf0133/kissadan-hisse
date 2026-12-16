@@ -1,0 +1,52 @@
+{
+ "id": "040",
+ "slug": "kurt_ve_tasma",
+ "title": "Kurt ve Tasma İzi",
+ "seed": 40873,
+ "kanca_yazi": "Karnın tok, peki boynundaki iz ne?",
+ "characters": {
+  "KURT": "a very thin wild grey wolf with shaggy fur, yellow eyes and a bushy tail, plain natural animal, no clothes",
+  "KOPEK": "a plump shiny golden-brown village dog with floppy ears and a narrow worn ring of missing fur around its neck, plain natural animal, no clothes"
+ },
+ "scenes": [
+  {
+   "text": "Aç kurt, hazır yemeği bırakıp kaçtı. Sebebi, köpeğin boynundaki küçücük bir izdi.",
+   "prompt": "{KURT} staring in surprise at the neck of {KOPEK}, the two animals face to face on a snowy village road, medium close shot, no people",
+   "yer": "Ezop Masalları"
+  },
+  {
+   "text": "Kış uzun sürmüş, kurt açlıktan bitkin düşmüş. Yolda tombul bir köpeğe rastlamış.",
+   "prompt": "{KURT} walking weakly on a snowy forest path at dusk, meeting {KOPEK} coming from the other side, wide shot, no people"
+  },
+  {
+   "text": "Köpek demiş ki: Benimle gel. Kapıda bekle, her gün önüne sıcak yemek gelsin.",
+   "prompt": "{KOPEK} sitting proudly next to a big steaming food bowl in front of a cozy stone farmhouse at evening, snow around, no people"
+  },
+  {
+   "text": "Kurt sevinçle peşine düşmüş. Yürürken köpeğin boynunda tüyleri dökülmüş bir halka görmüş.",
+   "prompt": "{KOPEK} walking ahead on a snowy road toward a farmhouse with lit windows, {KURT} following right behind and looking curiously at its neck, no people"
+  },
+  {
+   "text": "Bu iz ne? Köpek başını eğmiş: Önemli değil. Gündüzleri beni zincire bağlarlar.",
+   "prompt": "an iron chain and an empty leather collar lying on the snow beside a wooden dog house, {KOPEK} sitting next to them with a lowered head, no people"
+  },
+  {
+   "text": "Kurt durmuş: Yani istediğin yere gidemiyor musun? Sonra dönüp ormana koşmuş.",
+   "prompt": "{KURT} running freely across a moonlit snowy field toward a dark pine forest, {KOPEK} sitting far behind watching, wide shot, no people"
+  },
+  {
+   "text": "Rahatlığa imrenmeden önce, boynunda bıraktığı ize bak.",
+   "prompt": "{KURT} standing free on a snowy hilltop under a big full moon, wind in its fur, wide shot, no people"
+  }
+ ],
+ "hisse": "Rahatlığa imrenmeden önce, boynunda bıraktığı ize bak.",
+ "son_alt": "Bunu özgürlüğüne düşkün arkadaşına gönder",
+ "caption": "Kurt neden aç kaldı? 🐺\n\nÖzgürlük üzerine kısa bir Ezop masalı: aç bir kurt ile karnı tok bir köpeğin ders veren hikâyesi.\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#ezopmasalları",
+  "#özgürlük",
+  "#masal",
+  "#kurt",
+  "#kıssadanhissetr"
+ ]
+}

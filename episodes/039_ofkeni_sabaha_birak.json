@@ -1,0 +1,54 @@
+{
+ "id": "039",
+ "slug": "ofkeni_sabaha_birak",
+ "title": "Öfkeni Sabaha Bırak",
+ "seed": 39761,
+ "kanca_yazi": "20 yıl sonra döndü, evde yabancı vardı",
+ "characters": {
+  "ADAM": "a tired middle-aged Anatolian man with a grey-streaked short beard, a dark green vest over a cream shirt, a brown felt cap and a cloth bundle on his back",
+  "KADIN": "a kind middle-aged Anatolian woman with a white headscarf and a long dark red dress",
+  "GENC": "a tall young man around twenty with short dark hair, a thin mustache and a blue vest over a white shirt",
+  "USTA": "an old craftsman with a long grey beard, a brown leather apron and a small white cap"
+ },
+ "scenes": [
+  {
+   "text": "Yirmi yıl sonra evine döndü. Karısının yanında yabancı bir genç oturuyordu.",
+   "prompt": "{ADAM} standing in a dark garden at night looking at a glowing window of a small stone village house, inside the window {KADIN} and {GENC} sitting side by side at a low table, wide shot",
+   "yer": "Anadolu Masalı"
+  },
+  {
+   "text": "Adam yıllar önce ekmek parası için gurbete gitmiş, bir ustanın yanında çalışmış.",
+   "prompt": "{ADAM} and {USTA} standing in an old pottery workshop with shelves full of clay jars, warm daylight, wide shot"
+  },
+  {
+   "text": "Ayrılırken usta ona altınların yanında bir de öğüt vermiş: Öfkeni sabaha bırak.",
+   "prompt": "{USTA} talking wisely to {ADAM} at the doorway of the workshop, a small cloth pouch on a wooden table between them"
+  },
+  {
+   "text": "Adam gece köyüne varmış. Pencereden o genci görünce kan beynine sıçramış.",
+   "prompt": "close-up of the angry shocked face of {ADAM} at night, lit by warm window light, dark blue starry sky behind"
+  },
+  {
+   "text": "Tam kapıya yürürken ustasının sözü aklına gelmiş. Sabaha kadar ağacın altında beklemiş.",
+   "prompt": "{ADAM} sitting alone under a big old tree in the garden at night, thoughtful sad face, the small stone house with a lit window in the distance, moonlight, wide shot"
+  },
+  {
+   "text": "Gün doğarken genç dışarı çıkmış: Anne, belki bugün babam gelir! Meğer beşikte bıraktığı oğluymuş.",
+   "prompt": "{GENC} standing in front of the open door of a small stone village house at sunrise looking hopefully at the road, {KADIN} in the doorway behind him, wide shot"
+  },
+  {
+   "text": "Öfkeni sabaha bırak; yabancı sandığın, en yakının çıkabilir.",
+   "prompt": "{ADAM} embracing {GENC} in the village garden at golden sunrise, {KADIN} beside them with happy tears, wide shot"
+  }
+ ],
+ "hisse": "Öfkeni sabaha bırak; yabancı sandığın, en yakının çıkabilir.",
+ "son_alt": "Bunu çabuk öfkelenen birine gönder",
+ "caption": "Evdeki genç kimdi? 🏡\n\nÖfke üzerine kısa ibretlik bir hikâye: gurbetten dönen bir babanın hayatını tek bir öğütle kurtaran eski bir Anadolu masalı.\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#anadolumasalları",
+  "#ibretlikhikaye",
+  "#öfke",
+  "#aile",
+  "#kıssadanhissetr"
+ ]
+}

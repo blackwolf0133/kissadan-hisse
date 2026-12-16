@@ -1,0 +1,53 @@
+{
+ "id": "043",
+ "slug": "corbanin_buhari",
+ "title": "Çorbanın Buharı",
+ "seed": 43117,
+ "kanca_yazi": "Tek lokma yemedi, hesap geldi",
+ "characters": {
+  "HOCA": "an old Turkish man with a round friendly face, a long white beard and a large white turban",
+  "ASCI": "a big angry cook with a thick black mustache, a white apron and a red cap",
+  "YOKSUL": "a thin poor man with a short brown beard and a patched grey robe"
+ },
+ "scenes": [
+  {
+   "text": "Tek lokma yemedi. Yine de aşçı ondan yemek parası istedi.",
+   "prompt": "{ASCI} shouting angrily at {YOKSUL} in front of a big steaming copper pot, old Anatolian market street",
+   "yer": "Nasreddin Hoca"
+  },
+  {
+   "text": "Yoksul adam, kuru ekmeğini aşçının tenceresinden çıkan buhara tutup yumuşatmış.",
+   "prompt": "{YOKSUL} standing happily beside a big copper pot with rising steam in front of an old cook shop, a piece of dry bread above the steam"
+  },
+  {
+   "text": "Aşçı yakasına yapışmış: Buharımı kullandın, parasını ver! Tartışa tartışa kadıya gitmişler.",
+   "prompt": "{ASCI} and {YOKSUL} arguing while walking along an old Anatolian cobblestone street, wide shot"
+  },
+  {
+   "text": "O gün kadı Nasreddin Hoca'ymış. İkisini de sabırla dinlemiş, sonra bir kese istemiş.",
+   "prompt": "{HOCA} sitting cross-legged on a cushion as a judge, listening calmly, {ASCI} and {YOKSUL} standing in front of him"
+  },
+  {
+   "text": "Keseyi aşçının kulağına yaklaştırıp sallamış: Şıngır, şıngır! Duydun mu?",
+   "prompt": "close-up of a small leather coin pouch swinging in the air right beside the ear of {ASCI}, who looks surprised, no hands visible"
+  },
+  {
+   "text": "Duydum, demiş aşçı. Hoca gülmüş: Tamam, yemeğin buharını satan, paranın sesini alır.",
+   "prompt": "{HOCA} laughing warmly on his cushion, {ASCI} standing embarrassed with a red face, {YOKSUL} smiling behind him"
+  },
+  {
+   "text": "Hakkın olmayan hesabı çıkarırsan, sana yalnızca sesi kalır.",
+   "prompt": "{YOKSUL} and {HOCA} walking side by side and laughing in an old market street at sunset, {ASCI} far behind next to his steaming pot, wide shot"
+  }
+ ],
+ "hisse": "Hakkın olmayan hesabı çıkarırsan, sana yalnızca sesi kalır.",
+ "son_alt": "Bunu her şeyin hesabını tutan arkadaşına gönder",
+ "caption": "Buhara para verilir mi? 🍲\n\nKadılık yaptığı günlerden bir Nasreddin Hoca fıkrası: aşçı, yoksul adam ve paranın sesiyle ödenen hesabın kısa hikâyesi.\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#nasreddinhoca",
+  "#fıkra",
+  "#adalet",
+  "#hikaye",
+  "#kıssadanhissetr"
+ ]
+}

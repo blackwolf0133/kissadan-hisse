@@ -1,0 +1,52 @@
+{
+ "id": "042",
+ "slug": "kedi_fare_son_ip",
+ "title": "Kedi, Fare ve Son İp",
+ "seed": 42091,
+ "kanca_yazi": "Son ipi neden bilerek kesmedi?",
+ "characters": {
+  "KEDI": "a big orange striped cat with green eyes and a white chest, plain natural animal, no clothes",
+  "FARE": "a tiny grey mouse with big round ears and bright black eyes, plain natural animal, no clothes"
+ },
+ "scenes": [
+  {
+   "text": "Fare, can düşmanı kediyi ağdan kurtarıyordu. Ama son ipi bilerek kesmedi.",
+   "prompt": "{KEDI} caught under a rope net on the forest floor, {FARE} standing right in front of it next to one single uncut rope, close shot, no people",
+   "yer": "Kelile ve Dimne"
+  },
+  {
+   "text": "Kedi, avcının ağına düşmüş. Fare sevinecekmiş ama gelincikle baykuş da onu gözlüyormuş.",
+   "prompt": "{FARE} standing frightened on the forest ground, a brown weasel peeking from a bush on one side and an owl watching from a branch above, no people"
+  },
+  {
+   "text": "Fare kediye yaklaşmış: Beni yanında koru, ben de iplerini kemireyim.",
+   "prompt": "{FARE} talking bravely to {KEDI} lying under a rope net beneath a big tree, no people"
+  },
+  {
+   "text": "Kedi kabul etmiş. Gelincikle baykuş, ikisini yan yana görünce çekip gitmiş.",
+   "prompt": "{FARE} sitting safely close beside {KEDI} under a rope net, a brown weasel walking away into the forest in the background, no people"
+  },
+  {
+   "text": "Fare ipleri tek tek kemirmiş, sonuncuda durmuş: Bunu avcı gelince keserim.",
+   "prompt": "close-up of {FARE} sitting beside a single tight rope with several cut ropes lying around, {KEDI} looking at it worried, no people"
+  },
+  {
+   "text": "Avcı uzaktan görününce son ipi koparmış. Kedi ağaca, fare deliğine kaçmış.",
+   "prompt": "{KEDI} climbing quickly up a tree trunk, {FARE} running into a small hole between the tree roots, an empty rope net on the ground, wide shot, no people"
+  },
+  {
+   "text": "Zor günde düşmanınla bile anlaş; ama son ipi elinde tut.",
+   "prompt": "{FARE} looking out safely from its small hole between the tree roots, {KEDI} sitting on a high branch looking down, sunset forest, wide shot, no people"
+  }
+ ],
+ "hisse": "Zor günde düşmanınla bile anlaş; ama son ipi elinde tut.",
+ "son_alt": "Bunu herkese çabuk güvenen arkadaşına gönder",
+ "caption": "Fare neyi bekliyordu? 🐭\n\nGüven üzerine bir Kelile ve Dimne masalı: ağa düşen kedi ile akıllı farenin kısa hikâyesi.\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#keliledimne",
+  "#masal",
+  "#güven",
+  "#hayvanmasalları",
+  "#kıssadanhissetr"
+ ]
+}

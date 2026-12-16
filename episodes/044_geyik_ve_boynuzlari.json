@@ -1,0 +1,52 @@
+{
+ "id": "044",
+ "slug": "geyik_ve_boynuzlari",
+ "title": "Geyik ve Boynuzları",
+ "seed": 44203,
+ "kanca_yazi": "Kendinde en çok neyi beğenmiyorsun?",
+ "characters": {
+  "GEYIK": "a graceful reddish-brown deer with very large branching antlers and long thin legs, plain natural animal, no clothes",
+  "ASLAN": "a big golden lion with a thick dark brown mane, plain natural animal, no clothes"
+ },
+ "scenes": [
+  {
+   "text": "Hep bacaklarını beğenmezdi. O gün canını o ince bacaklar kurtardı.",
+   "prompt": "{GEYIK} leaping at full speed across an open golden plain, {ASLAN} chasing far behind, dynamic wide shot, no people",
+   "yer": "Ezop Masalları"
+  },
+  {
+   "text": "Geyik pınardan su içerken yansımasını görmüş. Boynuzlarına hayran kalmış: Ne kadar görkemliler!",
+   "prompt": "{GEYIK} standing at a calm clear forest spring, admiring its reflection with large antlers in the water, no people"
+  },
+  {
+   "text": "Sonra bacaklarına bakmış, yüzü düşmüş: Keşke bu kadar ince ve çirkin olmasalardı.",
+   "prompt": "{GEYIK} standing in shallow water looking down at its own thin legs with a sad face, forest spring, no people"
+  },
+  {
+   "text": "Tam o sırada bir aslan çıkagelmiş. Geyik fırlamış, açık ovada onu çok geride bırakmış.",
+   "prompt": "{ASLAN} stepping out of tall dry grass, {GEYIK} already running away in the distance on an open plain, wide shot, no people"
+  },
+  {
+   "text": "Ama ormana girince o görkemli boynuzlar dallara takılmış. Aslan yaklaşıyormuş.",
+   "prompt": "{GEYIK} in a dense forest with its large antlers tangled in low tree branches, worried eyes, {ASLAN} small in the far background, no people"
+  },
+  {
+   "text": "Geyik son bir güçle silkinip kurtulmuş. İnce bacakları onu yine uzaklara taşımış.",
+   "prompt": "{GEYIK} jumping free out of the forest into bright sunlight, broken twigs and leaves flying around, wide shot, no people"
+  },
+  {
+   "text": "Kendinde en beğenmediğin yan, bir gün seni kurtaran yan olabilir.",
+   "prompt": "{GEYIK} standing calmly on a green hill at sunset, proud and peaceful, its long thin legs clearly visible, wide shot, no people"
+  }
+ ],
+ "hisse": "Kendinde en beğenmediğin yan, bir gün seni kurtarabilir.",
+ "son_alt": "Bunu kendini beğenmeyen arkadaşına gönder",
+ "caption": "Geyiği ne kurtardı? 🦌\n\nKendini sevmek üzerine kısa bir Ezop masalı: boynuzlarıyla övünen, bacaklarından utanan geyiğin hikâyesi.\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#ezopmasalları",
+  "#özgüven",
+  "#masal",
+  "#geyik",
+  "#kıssadanhissetr"
+ ]
+}

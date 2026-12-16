@@ -1,0 +1,53 @@
+{
+ "id": "045",
+ "slug": "tanik_agac",
+ "title": "Tanık Ağaç",
+ "seed": 45329,
+ "kanca_yazi": "Yalancıyı bir ağaç ele verdi",
+ "characters": {
+  "ADAM": "an honest man with a short brown beard, a light blue robe and a small white turban",
+  "ARKADAS": "a sly man with a thin black mustache, a purple robe and a yellow turban",
+  "KADI": "an old wise judge with a long white beard, a black robe and a very large round white turban"
+ },
+ "scenes": [
+  {
+   "text": "Mahkemeye tanık olarak bir ağaç çağrıldı. Yalancıyı da o ağaç ele verdi.",
+   "prompt": "a huge old plane tree on a hill with glowing golden leaves, {ADAM} standing small in front of it looking up at it pleadingly, wide shot",
+   "yer": "Kabusname"
+  },
+  {
+   "text": "Adam, yolculuğa çıkarken altın kesesini bir ağacın altında arkadaşına emanet etmiş.",
+   "prompt": "{ADAM} and {ARKADAS} standing under a huge old plane tree, a small leather pouch on a flat stone between them, wide shot"
+  },
+  {
+   "text": "Dönünce arkadaşı inkâr etmiş: Ne kesesi? Bana hiçbir şey vermedin.",
+   "prompt": "{ARKADAS} standing at his house door with a fake innocent face, {ADAM} in front of him shocked and sad"
+  },
+  {
+   "text": "Kadı adama demiş ki: Git o ağacı çağır, tanıklık etsin. Arkadaşı bıyık altından gülmüş.",
+   "prompt": "{KADI} sitting on a cushion speaking calmly to {ADAM}, {ARKADAS} smirking at the side, old court room"
+  },
+  {
+   "text": "Bir süre sonra kadı öylesine sormuş: Ağaca varmış mıdır? Arkadaşı atılmış: Yok, orası uzak.",
+   "prompt": "{KADI} sitting on a cushion casually looking toward a window, {ARKADAS} sitting relaxed and answering confidently, old court room"
+  },
+  {
+   "text": "Kadı gülümsemiş: Keseyi hiç almadıysan, hangi ağaç olduğunu nereden biliyorsun?",
+   "prompt": "close-up of {ARKADAS} frozen with wide eyes and sweat drops on his forehead, {KADI} smiling wisely behind him"
+  },
+  {
+   "text": "Yalana tanık gerekmez; er geç kendini ele verir.",
+   "prompt": "{ADAM} sitting peacefully under a huge old plane tree at sunset with a small leather pouch beside him, smiling, wide shot"
+  }
+ ],
+ "hisse": "Yalana tanık gerekmez; er geç kendini ele verir.",
+ "son_alt": "Bunu yalanı hemen yakalayan arkadaşına gönder",
+ "caption": "Ağaç tanıklık eder mi? 🌳\n\nKabusname'den kısa ibretlik bir hikâye: emanete ihanet eden bir arkadaş ve yalanı tek soruyla çözen akıllı kadı.\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#kabusname",
+  "#ibretlikhikaye",
+  "#emanet",
+  "#dürüstlük",
+  "#kıssadanhissetr"
+ ]
+}

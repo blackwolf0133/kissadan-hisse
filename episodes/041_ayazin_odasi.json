@@ -1,0 +1,53 @@
+{
+ "id": "041",
+ "slug": "ayazin_odasi",
+ "title": "Ayaz'ın Kilitli Odası",
+ "seed": 41987,
+ "kanca_yazi": "O kilitli odada ne saklıyordu?",
+ "characters": {
+  "AYAZ": "a calm young man with a short black beard, a white turban and an elegant dark blue robe",
+  "SULTAN": "a majestic sultan with a full brown beard, a large white turban with a red jewel and a golden kaftan",
+  "VEZIR": "a thin jealous courtier with a pointed black beard, a tall green turban and a dark green robe"
+ },
+ "scenes": [
+  {
+   "text": "Her sabah gizli bir odaya kapanıyordu. Herkes orada altın sakladığını sandı.",
+   "prompt": "{AYAZ} entering a small heavy wooden door with a big iron lock at the end of a palace corridor, {VEZIR} secretly watching from behind a stone column, wide shot",
+   "yer": "Mevlânâ · Mesnevi"
+  },
+  {
+   "text": "Yoksul bir köylü olan Ayaz, dürüstlüğüyle Sultan Mahmud'un en yakını olmuş. Kıskananlar çokmuş.",
+   "prompt": "{AYAZ} standing respectfully beside the throne of {SULTAN}, {VEZIR} looking at him jealously from the side, grand palace hall"
+  },
+  {
+   "text": "Sultana fısıldamışlar: Ayaz hazineni çalıyor, o odada saklıyor! Sultan odanın aranmasını istemiş.",
+   "prompt": "{VEZIR} leaning close and whispering to {SULTAN} on his throne, the sultan looking doubtful"
+  },
+  {
+   "text": "Gece kilidi kırıp içeri dalmışlar. Ne altın varmış ne mücevher.",
+   "prompt": "{VEZIR} standing in the open doorway of a small bare empty stone room at night, very surprised face, lantern light"
+  },
+  {
+   "text": "Duvarda yalnızca eski bir post, altında da yırtık bir çift çarık duruyormuş.",
+   "prompt": "an old worn sheepskin coat hanging on a bare stone wall, a pair of torn old leather shoes on the floor below it, warm lantern light, no people"
+  },
+  {
+   "text": "Ayaz demiş ki: Saraya bunlarla geldim. Her sabah bakar, kim olduğumu hatırlarım.",
+   "prompt": "{AYAZ} standing humbly in the small stone room in front of an old worn sheepskin coat on the wall, {SULTAN} listening to him, touched"
+  },
+  {
+   "text": "Geldiği yeri kalbinde saklayan, yükseldiği yerde kendini kaybetmez.",
+   "prompt": "{AYAZ} alone in the small stone room in soft morning light, smiling peacefully at a pair of torn old leather shoes on the floor, wide shot"
+  }
+ ],
+ "hisse": "Geldiği yeri kalbinde saklayan, yükseldiği yerde kendini kaybetmez.",
+ "son_alt": "Bunu geldiği yeri unutmayan birine gönder",
+ "caption": "Odada ne vardı? 🗝️\n\nMesnevi'den kısa ibretlik bir hikâye: Sultan Mahmud ile Ayaz'ın, makam ve alçakgönüllülük üzerine anlatılan kıssası.\n\nHer akşam yeni bir kıssa için takip et 📜",
+ "hashtags": [
+  "#mesnevi",
+  "#mevlana",
+  "#ibretlikhikaye",
+  "#tevazu",
+  "#kıssadanhissetr"
+ ]
+}
